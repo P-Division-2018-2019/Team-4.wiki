@@ -90,8 +90,8 @@ Mine equipment automation comes in four different forms: remote control, telepor
 5.	Yes
 6.	By 21st of May.
 7.	Height : 1 feet, weight : 3 to 5 kg.
-8.	At least 20 meters
-9.	Excavation 
+8.	At least 10 meters.
+9.	Excavation.
 10.	Bot itself should carry the excavated material.
 11.	Movement, should emit light, should emit sound, camera.
 
