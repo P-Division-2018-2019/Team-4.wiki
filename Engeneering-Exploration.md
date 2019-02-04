@@ -1,7 +1,7 @@
 # Need Statement:"Excavation Bot"
-##   Designers:Prateek Hongal,Guruprasad K,Abhishek Koppa,Nandan Avadhani,Rahul Horti
-##   claints:
-##   Users:
+##   Designers:Prateek Hongal,Guruprasad K,Abhishek Koppa,Nandan Avadhani,Rahul Horti.
+##   claints:ISRO
+##   Users:ISRO
  
 ## ISRO in its next Chandrayaana project is willing to have an autonomous excavation robot which can be helpful for collecting sample (mud, sand or gravels) for scientific study.
 	
@@ -158,6 +158,7 @@ Prepare a bot which digs through the mud and and collects mud samples , which al
 1. The cost should not exceed Rs.5000.
 2. The bot should be operated from a range of 10metres.
 3. Holding capacity of the bot should be at least of 500 grams.
+4.Weight of the bot should be around 2-3kg.
 
 ## Problem definition version1.4
 
