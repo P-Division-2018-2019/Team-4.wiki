@@ -173,6 +173,7 @@ Prepare a bot within Rs.5000 which digs through land and collects mud samples wh
 2. Storage unit of the bot.
 3. Buzzer after the job is done.
 4. 360 degrees rotation.
+5.It should be controlled by the wireless means.
 
 ## Problem definition version1.5
 Prepare a bot which must cost within Rs.5000 which digs through land and collects mud samples which can work on all sorts of roads, which also works from a distance of 10 metres from the controller and whose holding capacity should be 500grams. The main objective of the bot should be to dig, collect and store the excavated material. It should carry a decent load and should be also able to transport, must be efficient and reliable and should indicate by a buzzer that the work is done.
