@@ -1,4 +1,4 @@
-# Need Statement:"Excavation Bot"
+# Need Statement: "Excavation Bot"
 ##   Designers : Prateek Hongal, Guruprasad K, Abhishek Koppa, Nandan Avadhani, Rahul Horti.
 ##   Clients: ISRO.
 ##   Users: ISRO.
