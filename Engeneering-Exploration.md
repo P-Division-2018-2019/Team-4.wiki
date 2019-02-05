@@ -1,8 +1,8 @@
 # Need Statement:"Excavation Bot"
-##   Designers:Prateek Hongal,Guruprasad K,Abhishek Koppa,Nandan Avadhani,Rahul Horti.
-##   claints:ISRO
-##   Users:ISRO
- 
+##   Designers : Prateek Hongal, Guruprasad K, Abhishek Koppa, Nandan Avadhani, Rahul Horti.
+##   Clients: ISRO.
+##   Users: ISRO.
+  
 ## ISRO in its next Chandrayaana project is willing to have an autonomous excavation robot which can be helpful for collecting sample (mud, sand or gravels) for scientific study.
 	
  
@@ -68,11 +68,11 @@ Mine equipment automation comes in four different forms: remote control, telepor
 
 |Questions such as|This question helps the designer to|
 |-----------------|-----------------------------------|                 
-|1.In what field are you going to use the bot?|Establish client’s objectives|
-|2.Where will you use this bot?|Establish client’s objectives|
-|3.What material should the bot excavate?|Establish client’s objectives|
-|4.What should be the holding capacity of the bot?|Establish client’s objectives|
-|5.Do you want a camera on the bot?|Establish client’s objectives|
+|1.In what kinds or areas do you want this bot to work on?|Establish client’s objectives|
+|2.Should the bot have enough strength to handle the outer damages?|Establish client’s objectives|
+|3.How long do you want the bot to work at a stretch?|Establish client’s objectives|
+|4.Do you want a camera on the bot?|Establish client’s objectives|
+|5.What should be the holding capacity of the bot?|Identify constraints|
 |6.When do you want this bot to be ready?|Identify constraints|
 |7.What should be the size of the bot?|Identify constraints|
 |8.What should be the operable range of bot?|Identify constraints|
@@ -83,23 +83,23 @@ Mine equipment automation comes in four different forms: remote control, telepor
 
 
 ## POSSIBLE ANSWERS TO THE ABOVE QUESTIONS:
-1.	For research purpose.
-2.	On all sorts of land.
-3.	Mainly mud or sand.
-4.	At least 500 grams
-5.	Yes
-6.	By 21st of May.
+1.	All sorts of areas.
+2.	Yes.
+3.	For a hour at a stretch.
+4.	Yes.
+5.	At least 500 grams.
+6.	By 21st of March.
 7.	Height : 1 feet, weight : 3 to 5 kg.
 8.	At least 10 meters.
 9.	Excavation.
-10.	Bot itself should carry the excavated material.
-11.	Movement, should emit light, should emit sound, camera.
+10.	The bot itself should be able to carry the excavated material.
+11.	Movement,360 degrees rotation, should emit light, should emit sound, camera.
 
 Obtain the information through basic survey and customer interaction and arrive at requirements
 
 |Observation from Lit.survey|Requirements|
 |---------------------------|------------|
-|1.the land to be excavated is hard.|The nails used to dig should be hard and sharp.|
+|1. The land to be excavated is hard.|The nails used to dig should be hard and sharp.|
 |2. The land will be uneven.|The bot requires big and strong wheels for its movement.|
 |3. The sample of the material should be collected.|The bot needs space for storage.|
 |4. The bot should be able to operate from long distance.|The signal strength should be strong,so as to increase the range.|
@@ -115,8 +115,8 @@ Step 1: Prepare a list of design objectives
 |Sl.no|Objectives|
 |-----|----------|
 |01.|The bot should be able to move on all kinds of paths.|
-|02.|The cost of the bot should be affordable.|
-|03.|The range of the bot should be good.|
+|02.|The bot should have strong outer body.|
+|03.|The bot should have high battery life,so that it could work for loner period of time.|
 |04.|The bot should be able to dig through rough lands as well.|
 |05.|The bot should have a good carrying capacity.|
 
@@ -125,30 +125,30 @@ Step 1: Prepare a list of design objectives
 ## 1.4 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC).
 
-|Objectives|Affordability|Good range|Ease of operation|Storage|
-|----------|-------------|----------|-----------------|-------|
-|Mobility|	****	|1	|1|	1|	1|
-|Affordability	|0	|****	|0|	1|	0|
-|Good range	|0	|1	|****|	1|	0|
-|Ease of operation|	|0	|0	|0|	****|	0
-|Storage	|0	|1	|1	|1|	****|
+|Objectives|Mobility|Strong outer body|High battery life|Ease of operation|Storage|
+|----------|--------|-------------|----------|-----------------|-------|
+|Mobility|	****	|0	|0|	1|	1|
+|Strong outer body	|1	|****	|1|	1|	1|
+|High battery life	|1	|0	|****|	1|	1|
+|Ease of operation|	0	|0	|0|	****|	0|
+|Storage	|0	|0	|0	|1|	****|
 
 
 
 
 ## Rank the objectives in order of decreasing value of importance and the list is  version 1.3
-1. Able to operate on all types of paths (mobility).
-2. Good carrying capacity (storage).
-3. Good able to operate range.
-4. Cost management.
+1. The bot should have a strong outer body,so that the internal parts do not get damaged.
+2. High battery life,so that it could work for longer period of time .
+3. Able to operate on all types of paths (mobility).
+4. Storage.
 5. Ease of operation.
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.3 the problem definition is formulated as follows 
 
 
-## Problem definition version1.3
+## Problem definition version 1.3
 
-Prepare a bot which digs through the mud and and collects mud samples , which also operates on all kinds of paths, has a good range ,ease of operation at a low cost.
+Prepare a bot which digs through the mud and and collects mud samples ,which must have a strong outer body and has enough battery life to work without breakdown,which also operates on all kinds of paths, has a good range ,ease of operation at a low cost.
 
 
         
@@ -156,27 +156,26 @@ Prepare a bot which digs through the mud and and collects mud samples , which al
 ## 1.4 Identify constraints
 
 1. The cost should not exceed Rs.5000.
-2. The bot should be operated from a range of 10metres.
+2. The bot should be operated from a range of 10 meters.
 3. Holding capacity of the bot should be at least of 500 grams.
-4.Weight of the bot should be around 2-3kg.
+4. Weight of the bot should be around 2-3 kg.
 
-## Problem definition version1.4
+## Problem definition version 1.4
 
-Prepare a bot within Rs.5000 which digs through land and collects mud samples which can work on all sorts of roads, which also works at a distance of 10metres from the controller and whose holding capacity should be 500grams.
+Prepare a bot within Rs.5000 which digs through land and collects mud samples which can work on all sorts of roads, which must work at a distance of 10 meters from the controller and whose holding capacity is 500 grams. Weight of the bot should be around 2-3 kg.
 
 
 
 ## 1.5 Establish functions 
 
-
 1. Movement.
 2. Storage unit of the bot.
 3. Buzzer after the job is done.
-4. 360 degrees rotation.
-5.It should be controlled by the wireless means.
+4. 360 degrees rotation of the excavator.
+5. It should be controlled by the wireless means.
 
-## Problem definition version1.5
-Prepare a bot which must cost within Rs.5000 which digs through land and collects mud samples which can work on all sorts of roads, which also works from a distance of 10 metres from the controller and whose holding capacity should be 500grams. The main objective of the bot should be to dig, collect and store the excavated material. It should carry a decent load and should be also able to transport, must be efficient and reliable and should indicate by a buzzer that the work is done.
+## Problem definition version 1.5
+Prepare a bot which must cost within Rs.5000 which digs through land and collects mud samples which can work on all sorts of roads, which also works from a distance of 10 meters from the controller and whose holding capacity should be 500 grams. The main objective of the bot should be to dig, collect and store the excavated material. It should carry a minimum load of 100 grams at a stretch and should be also able to transport,must have a strong outer body with high battery life so that it could work for longer period of time without breakdown and must be efficient and reliable and should indicate by a buzzer that the work is done.The bot should be controlled by wireless means.
 
 
 
