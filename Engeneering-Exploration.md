@@ -117,7 +117,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 
 
-## Rank the objectives in order of decreasing value of importance and the list is  version 1.3
+## Rank the objectives in order of decreasing value of importance and the list is version 1.4
 1. The bot should have a strong outer body,so that the internal parts do not get damaged.
 2. High battery life,so that it could work for longer period of time .
 3. Able to operate on all types of paths (mobility).
@@ -134,20 +134,20 @@ Prepare a bot which digs through the mud and and collects mud samples ,which mus
 
         
          
-## 1.4 Identify constraints
+## 1.5 Identify constraints
 
 1. The cost should not exceed Rs.5000.
 2. The bot should be operated from a range of 10 meters.
 3. Holding capacity of the bot should be at least of 500 grams.
 4. Weight of the bot should be around 2-3 kg.
 
-## Problem definition version 1.4
+## Problem definition version 1.5
 
 Prepare a bot within Rs.5000 which digs through land and collects mud samples which can work on all sorts of roads, which must work at a distance of 10 meters from the controller and whose holding capacity is 500 grams. Weight of the bot should be around 2-3 kg.
 
 
 
-## 1.5 Establish functions 
+## 1.6 Establish functions 
 
 1. Movement.
 2. Storage unit of the bot.
@@ -155,7 +155,7 @@ Prepare a bot within Rs.5000 which digs through land and collects mud samples wh
 4. 360 degrees rotation of the excavator.
 5. It should be controlled by the wireless means.
 
-## Problem definition version 1.5
+## Problem definition version 1.6
 Prepare a bot which must cost within Rs.5000 which digs through land and collects mud samples which can work on all sorts of roads, which also works from a distance of 10 meters from the controller and whose holding capacity should be 500 grams. The main objective of the bot should be to dig, collect and store the excavated material. It should carry a minimum load of 100 grams at a stretch and should be also able to transport,must have a strong outer body with high battery life so that it could work for longer period of time without breakdown and must be efficient and reliable and should indicate by a buzzer that the work is done.The bot should be controlled by wireless means.
 
 
