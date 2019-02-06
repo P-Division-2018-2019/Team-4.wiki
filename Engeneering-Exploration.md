@@ -55,7 +55,7 @@ Mine equipment automation comes in four different forms: remote control, telepor
 |6.When do you want this bot to be ready?|Identify constraints|
 |7.What should be the size of the bot?|Identify constraints|
 |8.What should be the operable range of bot?|Identify constraints|
-|9.What is the main objective of the bot?|Establish functions|
+|9.What is the main function of the bot?|Establish functions|
 |10.How should the excavated material be transported?|Establish functions|
 |11.What are the other functions that the bot should be able to perform?|Establish functions|
 
