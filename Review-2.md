@@ -1,25 +1,28 @@
-Task 2.1: For the video shown formulate the problem definition by listing objectives,constraints and functions.
+## Task 2.1: For the video shown formulate the problem definition by listing objectives,constraints and functions.
 
 
-Problem definition:
+## Problem definition:
+                  
                    Prepare a bot which must cost within Rs.5000 which digs through land and collects mud samples which can work on all sorts of roads, which also works from a distance of 10 meters from the controller and whose holding capacity should be 500 grams. The main objective of the bot should be to dig, collect and store the excavated material. It should carry a minimum load of 100 grams at a stretch and should be also able to transport,must have a strong outer body with high battery life so that it could work for longer period of time without breakdown and must be efficient and reliable and should indicate by a buzzer that the work is done.The bot should be controlled by wireless means.
 
-Task 2.2: List the inputs,outputs,of the system and represent black box model
+## Task 2.2: List the inputs,outputs,of the system and represent black box model
 
 |Inputs|Outputs|
 |------|-------|
 |1. Electrical signals|Movement of the bot|
 |2. Battery(cell)|Rotation of the hand|
 
-Task 2.3: List the functions of the system.
+## Task 2.3: List the functions of the system.
 
 1.Receive the signal.
 
 2.Move according to the signals.
 
-3.Storing the excavated material.
+3.Excavating the material.
 
-2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
+4.Storing the excavated material.
+
+## 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
 
 
 of achieving the functions.
@@ -28,4 +31,5 @@ of achieving the functions.
 |---------|------|------|------|------|
 |1. Receiving signals|Wired|Wireless|Voice control|Hand motion|
 |2. Moving according to the signals|Wheels|Roller|Robotic legs|Flight|
-|3. Storing the excavated material|Storage box on the bot|Separate storage box|-|-|           
+|3. Excavating the material|Toothed picker|Toothless sharp picker|Robotic hand|-|
+|4. Storing the excavated material|Storage box on the bot|Separate storage box|-|-|           
