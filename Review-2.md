@@ -9,8 +9,10 @@
 
 |Inputs|Outputs|
 |------|-------|
-|1. Electrical signals|Movement of the bot|
-|2. Battery(cell)|Rotation of the hand|
+| Electrical signals|Movement of the bot|
+| Battery(cell)|Rotation of the hand|
+||Excavation|
+||Storage|
 
 ## Task 2.3: List the functions of the system.
 
