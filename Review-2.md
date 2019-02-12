@@ -14,7 +14,9 @@ Task 2.2: List the inputs,outputs,of the system and represent black box model
 Task 2.3: List the functions of the system.
 
 1.Receive the signal.
+
 2.Move according to the signals.
+
 3.Storing the excavated material.
 
 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
