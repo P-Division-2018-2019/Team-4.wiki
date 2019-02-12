@@ -10,9 +10,9 @@
 |Inputs|Outputs|
 |------|-------|
 | Electrical signals|Movement of the bot|
-| Battery(cell)|Rotation of the hand|
+| Battery(cell)|Rotation of the arm|
 ||Excavation|
-||Storage|
+
 
 ## Task 2.3: List the functions of the system.
 
@@ -33,5 +33,5 @@ of achieving the functions.
 |---------|------|------|------|------|
 |1. Receiving signals|Wired|Wireless|Voice control|Hand motion|
 |2. Moving according to the signals|Wheels|Roller|Robotic legs|Flight|
-|3. Excavating the material|Toothed picker|Toothless sharp picker|Robotic hand|-|
+|3. Excavating the material|Toothed picker|Toothless sharp picker|Robotic arm|-|
 |4. Storing the excavated material|Storage box on the bot|Separate storage box|-|-|           
