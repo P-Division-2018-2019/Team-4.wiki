@@ -33,5 +33,5 @@ of achieving the functions.
 |---------|------|------|------|------|
 |1. Receiving signals|Wired|Wireless|Voice control|Hand motion|
 |2. Moving according to the signals|Wheels|Roller|Robotic legs|Flight|
-|3. Excavating the material|Toothed picker|Toothless sharp picker|Robotic arm|-|
+|3. Excavating the material|Toothed picker|Toothless sharp picker|Robotic arm|Driller and separate picker|
 |4. Storing the excavated material|Storage box on the bot|Separate storage box|-|-|           
