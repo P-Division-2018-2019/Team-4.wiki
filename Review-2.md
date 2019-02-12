@@ -13,7 +13,7 @@
 | Battery(cell)|Rotation of the arm|
 ||Excavation|
 
-
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/52087644_104239047383931_7724403093063860224_n.jpg?_nc_cat=111&_nc_ht=scontent.fixe1-1.fna&oh=05fec153afc517a5f9ce05978cc4248a&oe=5CF15735)
 ## Task 2.3: List the functions of the system.
 
 1.Receive the signal.
@@ -24,7 +24,15 @@
 
 4.Storing the excavated material.
 
+Draw the functional tree
+
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/52333460_104239517383884_7615403957032058880_n.jpg?_nc_cat=108&_nc_ht=scontent.fixe1-1.fna&oh=2cf8d1ad79a767b9480107261dda116e&oe=5CFA66C5)
+
 ## 2.3.2 Write the glass box representation of the system in terms of functional blocks(requirements in the system with respect to user actions)
+
+
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/51754611_104240074050495_2372187167171543040_n.jpg?_nc_cat=109&_nc_ht=scontent.fixe1-1.fna&oh=c1b3d230a4e01214851006281c463d4b&oe=5CF17257)
+
 
 
 of achieving the functions.
@@ -34,4 +42,17 @@ of achieving the functions.
 |1. Receiving signals|Wired|Wireless|Voice control|Hand motion|
 |2. Moving according to the signals|Wheels|Roller|Robotic legs|Flight|
 |3. Excavating the material|Toothed picker|Toothless sharp picker|Robotic arm|Driller and separate picker|
-|4. Storing the excavated material|Storage box on the bot|Separate storage box|-|-|           
+|4. Storing the excavated material|Storage box on the bot|Separate storage box|-|-|        
+
+
+Draw concept 1
+
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/52001253_104239610717208_4173741096746090496_n.jpg?_nc_cat=110&_nc_ht=scontent.fixe1-1.fna&oh=33c91bc8305648abc06131bd6e2304e3&oe=5CEF7280)   
+
+
+Draw concept 2
+
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/52303885_104239960717173_2213857827779248128_n.jpg?_nc_cat=104&_nc_ht=scontent.fixe1-1.fna&oh=8f0b9101575b2e201218c5e5e32aaaca&oe=5D00B2D8)
+
+
+Draw concept 3
