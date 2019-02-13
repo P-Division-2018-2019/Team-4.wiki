@@ -58,8 +58,7 @@ of achieving the functions.
 
 ## Draw concept 3
 
-![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/51885768_104252237382612_3953095149143195648_n.jpg?_nc_cat=109&_nc_ht=scontent.fixe1-1.fna&oh=81418bae62091702753d4dd855305ca8&oe=5CFED184)
+
 
 ## Draw concept 4
 
-![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/52274854_104252247382611_1007450408240545792_n.jpg?_nc_cat=101&_nc_ht=scontent.fixe1-1.fna&oh=00cdda0c2bd0d912c927094d7ed812d5&oe=5CE51FF9)
