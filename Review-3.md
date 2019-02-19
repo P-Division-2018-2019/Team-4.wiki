@@ -42,6 +42,6 @@ Justification
 |4|Mobility|-|It has wheels which are not suitable for all kinds of surfaces |
 |4|Stronger outer body|+|Made up of metal body|
 |4|High battery life|+|Smaller in size thus consumes less power|
-|4|Ease of operation|-||
-|4|Storage|++||
+|4|Ease of operation|-|As it includes driller and vacuum mechanisms,it is difficult to operate |
+|4|Storage|++|Has got ample space for storage|
 
