@@ -1,4 +1,4 @@
-|Objectives|Weight-age|
+|Objectives|Weightage|
 |----------|----------|
 |Mobility|9|
 |Strong outer body|8|
@@ -6,7 +6,7 @@
 |Ease of operation|5|
 |Storage|6|
 
-Pugh Chart
+## Pugh Chart
 
 |Objectives|Weightage|Design Idea 1|Design idea 2|Design idea 3|Design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
@@ -19,7 +19,7 @@ Pugh Chart
 |- score||21|0|12|14|
 |Total||-1|0|2|13|
 
-Justification
+## Justification
 
 
 |Design idea no.|Objectives|Score given|Justification|
