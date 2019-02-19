@@ -18,3 +18,30 @@ Pugh Chart
 |+ score||20|0|14|27|
 |- score||21|0|12|14|
 |Total||-1|0|2|13|
+
+Justification
+
+
+|Design idea no.|Objectives|Score given|Justification|
+|---------------|----------|-----------|-------------|
+|1|Mobility|-|It has wheels which are not suitable for all kinds of surfaces|
+|1|Stronger outer body|+|Completely made up of metal|
+|1|High battery life|+|Wheels consume less power as compared to chain rollers|
+|1|Ease of operation|+|Wheels are easy to control as it can move to desired direction easily|
+|1|Storage|--|No self storage|
+|2|Mobility|Datum|-|
+|2|Stronger outer body|Datum|-|
+|2|High battery life|Datum|-|
+|2|Ease of operation|Datum|-|
+|2|Storage|Datum|-|
+|3|Mobility|0|It has chain rollers thus it is same as that of the datum|
+|3|Stronger outer body|+|Outer body is made up of metal|
+|3|High battery life|-|Needs more power as it has got storage box on it|
+|3|Ease of operation|-|Chain drive is difficult to operate|
+|3|Storage|+|Has its own storage box|
+|4|Mobility|-|It has wheels which are not suitable for all kinds of surfaces |
+|4|Stronger outer body|+|Made up of metal body|
+|4|High battery life|+|Smaller in size thus consumes less power|
+|4|Ease of operation|-||
+|4|Storage|++||
+
