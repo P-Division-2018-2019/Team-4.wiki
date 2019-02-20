@@ -1,4 +1,3 @@
-
 ![](https://m.facebook.com/story.php?story_fbid=112033806604455&id=100033935078170)
 
 |Objectives|Weightage|
