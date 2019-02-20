@@ -45,3 +45,4 @@
 |4|Ease of operation|-|As it includes driller and vacuum mechanisms,it is difficult to operate |
 |4|Storage|++|Has got ample space for storage|
 
+Identify Sub systems
