@@ -48,6 +48,7 @@
 Identify Sub systems
 
 |Sl no.|Sub system name|
+|------|---------------|
 |1|Receiving signal|
 |2|Movement|
 |3|excavation|
