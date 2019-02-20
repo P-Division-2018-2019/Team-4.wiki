@@ -72,7 +72,7 @@ Sub system 2
 
 
 ||Sub system 1|Sub system 3|Sub system 4|
-||------------|------------|-----------|
+|-|------------|------------|-----------|
 |Energy interaction|No|No|No|
 |Data interaction|Yes|Yes|Yes|
 |Material interaction|No|No|No|
