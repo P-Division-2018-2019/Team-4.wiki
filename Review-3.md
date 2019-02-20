@@ -1,4 +1,6 @@
-![](https://m.facebook.com/story.php?story_fbid=112033806604455&id=100033935078170)
+![](https://scontent.fblr1-4.fna.fbcdn.net/v/t1.0-9/52788173_112033766604459_5629503476993097728_n.jpg?_nc_cat=104&_nc_ht=scontent.fblr1-4.fna&oh=687498cd635027b8c7f9c3828c9bff4a&oe=5CF26C15)
+
+![](https://scontent.fblr1-3.fna.fbcdn.net/v/t1.0-9/52674316_112815876526248_9167884083047432192_n.jpg?_nc_cat=103&_nc_ht=scontent.fblr1-3.fna&oh=ca506ff41bb6ac2877d400f9b776fa2d&oe=5D274450)
 
 |Objectives|Weightage|
 |----------|----------|
