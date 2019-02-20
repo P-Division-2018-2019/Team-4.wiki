@@ -46,3 +46,41 @@
 |4|Storage|++|Has got ample space for storage|
 
 Identify Sub systems
+
+|Sl no.|Sub system name|
+|1|Receiving signal|
+|2|Movement|
+|3|excavation|
+|4|storage|
+
+Interaction details
+
+|||Sub system 1||
+||Sub system 2|Sub system 3|Sub system 4|
+|Energy interaction|No|No|No|
+|Data interaction|Yes|Yes|Yes|
+|Material interaction|No|No|No|
+|Spatial interaction|No|No|No|
+
+|||Sub system 2||
+||Sub system 1|Sub system 3|Sub system 4|
+|Energy interaction|No|No|No|
+|Data interaction|Yes|Yes|Yes|
+|Material interaction|No|No|No|
+|Spatial interaction|No|No|No|
+
+
+|||Sub system 3||
+||Sub system 1|Sub system 2|Sub system 4|
+|Energy interaction||||
+|Data interaction||||
+|Material interaction||||
+|Spatial interaction|||||
+
+
+|||Sub system 1||
+||Sub system 2|Sub system 3|Sub system 4|
+|Energy interaction||||
+|Data interaction||||
+|Material interaction||||
+|Spatial interaction|||||
