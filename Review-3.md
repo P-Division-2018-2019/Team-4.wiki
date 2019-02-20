@@ -55,32 +55,46 @@ Identify Sub systems
 
 Interaction details
 
-|||Sub system 1||
-||Sub system 2|Sub system 3|Sub system 4|
+Sub system 1
+
+
+|_|Sub system 2|Sub system 3|Sub system 4|
+|-|------------|------------|-----------|
 |Energy interaction|No|No|No|
 |Data interaction|Yes|Yes|Yes|
 |Material interaction|No|No|No|
 |Spatial interaction|No|No|No|
 
-|||Sub system 2||
+Sub system 2
+
+
 ||Sub system 1|Sub system 3|Sub system 4|
+|-|------------|------------|-----------|
 |Energy interaction|No|No|No|
 |Data interaction|Yes|Yes|Yes|
 |Material interaction|No|No|No|
 |Spatial interaction|No|No|No|
 
 
-|||Sub system 3||
+Sun system 3
+
+
+
 ||Sub system 1|Sub system 2|Sub system 4|
-|Energy interaction||||
-|Data interaction||||
-|Material interaction||||
-|Spatial interaction|||||
+|-|------------|------------|-----------|
+|Energy interaction|No|No|No|
+|Data interaction|Yes|Yes|Yes|
+|Material interaction|No|No|No|
+|Spatial interaction|No|No|No|
+
+Sub system 4
 
 
-|||Sub system 1||
-||Sub system 2|Sub system 3|Sub system 4|
-|Energy interaction||||
-|Data interaction||||
-|Material interaction||||
-|Spatial interaction|||||
+||Sub system 1|Sub system 2|Sub system 4|
+|-|------------|------------|-----------|
+|Energy interaction|No|No|No|
+|Data interaction|Yes|Yes|Yes|
+|Material interaction|No|No|No|
+|Spatial interaction|No|No|No|
+
+
