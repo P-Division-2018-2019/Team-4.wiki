@@ -98,8 +98,8 @@
 |------|---------------|
 |1|Receiving signal|
 |2|Movement|
-|3|excavation|
-|4|storage|
+|3|Excavation|
+|4|Storage|
 
 ## Interaction details
 
