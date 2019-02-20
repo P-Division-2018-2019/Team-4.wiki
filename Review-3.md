@@ -80,7 +80,7 @@ Sub system 2
 
 
 
-Sun system 3
+Sub system 3
 
 
 
@@ -91,6 +91,7 @@ Sun system 3
 |Material interaction|No|No|No|
 |Spatial interaction|No|No|No|
 
+Sub system 4
 
 ||Sub system 1|Sub system 2|Sub system 4|
 |-|------------|------------|-----------|
