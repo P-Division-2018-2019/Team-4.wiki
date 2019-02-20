@@ -45,6 +45,9 @@
  mechanism.
 
 
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/51754611_104240074050495_2372187167171543040_n.jpg?_nc_cat=109&_nc_ht=scontent.fixe1-1.fna&oh=c1b3d230a4e01214851006281c463d4b&oe=5CF17257)
+
+
 |Objectives|Weightage|
 |----------|----------|
 |Mobility|9|
