@@ -45,7 +45,7 @@
 |4|Ease of operation|-|As it includes driller and vacuum mechanisms,it is difficult to operate |
 |4|Storage|++|Has got ample space for storage|
 
-Identify Sub systems
+## Identify Sub systems
 
 |Sl no.|Sub system name|
 |------|---------------|
@@ -54,9 +54,9 @@ Identify Sub systems
 |3|excavation|
 |4|storage|
 
-Interaction details
+## Interaction details
 
-Sub system 1
+# Sub system 1
 
 
 ||Sub system 2|Sub system 3|Sub system 4|
@@ -68,7 +68,7 @@ Sub system 1
           
 
 
-Sub system 2
+# Sub system 2
 
 
 ||Sub system 1|Sub system 3|Sub system 4|
@@ -81,7 +81,7 @@ Sub system 2
 
 
 
-Sub system 3
+# Sub system 3
 
 
 
@@ -92,7 +92,7 @@ Sub system 3
 |Material interaction|No|No|No|
 |Spatial interaction|No|No|No|
 
-Sub system 4
+# Sub system 4
 
 ||Sub system 1|Sub system 2|Sub system 4|
 |-|------------|------------|-----------|
