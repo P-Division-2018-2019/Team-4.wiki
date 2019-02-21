@@ -63,11 +63,11 @@
 |Mobility|9|-|Datum|0|-|
 |Strong outer body|8|+|Datum|+|+|
 |High battery life|7|+|Datum|-|+|
-|Ease of operation|5|+|Datum|-|-|
+|Ease of operation|5|+|Datum|-|+|
 |Storage|6|--|Datum|+|++|
-|+ score||20|0|14|27|
-|- score||21|0|12|14|
-|Total||-1|0|2|13|
+|+ score||20|0|14|32|
+|- score||21|0|12|9|
+|Total||-1|0|2|23|
 
 ## Justification
 
@@ -92,7 +92,7 @@
 |4|Mobility|-|It has wheels which are not suitable for all kinds of surfaces |
 |4|Stronger outer body|+|Made up of metal body|
 |4|High battery life|+|Smaller in size thus consumes less power|
-|4|Ease of operation|-|As it includes driller and vacuum mechanisms,it is difficult to operate |
+|4|Ease of operation|+|As it includes screw mechanism,it is easier to operate |
 |4|Storage|++|Has got ample space for storage|
 
 ## Identify Sub systems
