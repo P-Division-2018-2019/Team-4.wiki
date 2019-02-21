@@ -113,7 +113,7 @@
 |-|------------|------------|-----------|
 |Energy interaction|No|No|No|
 |Data interaction|Yes|Yes|Yes|
-|Material interaction|No|No|No|
+|Material interaction|Yes|Yes|No|
 |Spatial interaction|No|No|No|
           
 
@@ -123,9 +123,9 @@
 
 ||Sub system 1|Sub system 3|Sub system 4|
 |-|------------|------------|-----------|
-|Energy interaction|No|No|No|
-|Data interaction|Yes|Yes|Yes|
-|Material interaction|No|No|No|
+|Energy interaction|No|Yes|No|
+|Data interaction|Yes|No|No|
+|Material interaction|Yes|Yes|No|
 |Spatial interaction|No|No|No|
 
 
@@ -137,9 +137,9 @@
 
 ||Sub system 1|Sub system 2|Sub system 4|
 |-|------------|------------|-----------|
-|Energy interaction|No|No|No|
-|Data interaction|Yes|Yes|Yes|
-|Material interaction|No|No|No|
+|Energy interaction|No|Yes|No|
+|Data interaction|Yes|Yes|No|
+|Material interaction|No|Yes|No|
 |Spatial interaction|No|No|No|
 
 # Sub system 4
@@ -147,6 +147,6 @@
 ||Sub system 1|Sub system 2|Sub system 4|
 |-|------------|------------|-----------|
 |Energy interaction|No|No|No|
-|Data interaction|Yes|Yes|Yes|
+|Data interaction|No|No|No|
 |Material interaction|No|No|No|
 |Spatial interaction|No|No|No|
