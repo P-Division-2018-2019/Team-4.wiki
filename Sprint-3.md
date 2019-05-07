@@ -13,9 +13,13 @@
 
 ![jj](https://user-images.githubusercontent.com/42488110/49501677-6e5be100-f899-11e8-817c-713ec257c264.PNG)
 
-4) Model:
+4} Model:
 
 ![WhatsApp Image 2019-05-07 at 4 11 26 PM](https://user-images.githubusercontent.com/46956008/57294042-0594c100-70e4-11e9-9ece-bfac36ed4741.jpeg)
 ![WhatsApp Image 2019-05-07 at 4 11 26 PM (1)](https://user-images.githubusercontent.com/46956008/57294051-0a597500-70e4-11e9-9b29-8d4911a6eca5.jpeg)
+
+
+
+5} Bill of materials
 
 
