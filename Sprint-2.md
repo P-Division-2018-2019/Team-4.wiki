@@ -6,3 +6,7 @@
 2) Circuit Daigram
 
 ![Arm](https://user-images.githubusercontent.com/46956008/57293459-6fac6680-70e2-11e9-9fbb-edc64232bfb5.JPG)
+
+3) Model 
+
+![WhatsApp Image 2019-05-07 at 3 49 30 PM](https://user-images.githubusercontent.com/46956008/57293598-cb76ef80-70e2-11e9-9e36-a672d6d3e11e.jpeg)
