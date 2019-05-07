@@ -9,8 +9,7 @@
 
 3) Bill Of Material:
 
-![bom](https://user-images.githubusercontent.com/42488110/49498559-74e65a80-f891-11e8-85d7-315e184039ce.PNG)
-
+![WhatsApp Image 2019-05-07 at 3 41 50 PM](https://user-images.githubusercontent.com/46956008/57292272-0119d980-70df-11e9-85ae-e61196c7a75a.jpeg)
 4)3D Model:
 
 ![5](https://user-images.githubusercontent.com/42488110/49498893-9136c700-f892-11e8-8427-871b3ec0a000.PNG)
