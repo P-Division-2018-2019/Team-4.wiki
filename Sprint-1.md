@@ -5,7 +5,7 @@
 
 2) Circuit Diagram:
 
-![cid](https://user-images.githubusercontent.com/42488110/49498483-3781cd00-f891-11e8-8022-a596f0969eab.PNG)
+
 
 3) Bill Of Material:
 
