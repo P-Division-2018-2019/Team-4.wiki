@@ -21,3 +21,23 @@
 | 2| 2| Screws and bolts| 3 |
 | 3| 2| Dc motors| 3 |
 | 4| 2| 2 channel relays| 4 |
+
+
+5) Functionality test report
+
+        In this sprint the bot had to perform 4 tasks, our bot could perform all of the following tasks: 
+Movement of support 1:
+- Upwards
+- Downwards
+
+Movement of support 2:
+- Upwards
+- Downwards
+
+Movement of support 3:
+- Upwards
+- Downwards
+
+Rotation of rotating plate:
+- Right
+- Left
