@@ -17,6 +17,8 @@
 |2 | 1  | Metal base | 1|
 |3 | 1 | DC motors |  2|
 |4| 1 | channel realy | 2 |
+
+
 4)3D Model:
 
 ![5](https://user-images.githubusercontent.com/42488110/49498893-9136c700-f892-11e8-8427-871b3ec0a000.PNG)
