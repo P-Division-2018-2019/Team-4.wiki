@@ -70,3 +70,6 @@ Rotation of rotating plate:
 
 
 ![Screenshot (17)](https://user-images.githubusercontent.com/46956008/57318793-c46ad400-7118-11e9-811d-680c1bc601e3.png)
+
+
+![Screenshot (18)](https://user-images.githubusercontent.com/46956008/57318981-23c8e400-7119-11e9-85a9-7df293a87c48.png)
