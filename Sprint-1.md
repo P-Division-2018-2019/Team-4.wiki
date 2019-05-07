@@ -19,7 +19,7 @@
 |4| 1 | channel realy | 2 |
 
 
-4)3D Model:
+4) 3D Model:
 
 ![5](https://user-images.githubusercontent.com/42488110/49498893-9136c700-f892-11e8-8427-871b3ec0a000.PNG)
 
@@ -37,3 +37,15 @@
 
 
 ![whatsapp image 2018-12-05 at 1 52 12 pm](https://user-images.githubusercontent.com/42488110/49499823-263abf80-f895-11e8-81e5-562f75c9658c.jpeg)
+
+
+6) Functionality report
+
+
+       In this sprint the robot had 5 tasks to be performed and all the 5 tasks, performed successfully were:
+Locomotion
+- Forward
+- Backward
+- Right
+- Left 
+- Stop
