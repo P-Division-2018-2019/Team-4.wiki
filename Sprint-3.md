@@ -35,3 +35,13 @@
 |7|3|Metal base|1|
 |8|3|Tyres and rims|4|
 |9|3|‘L’ clamps(1/2”)|10|
+
+
+
+
+Locomotion
+- Forward
+- Backward
+- Right
+- Left 
+- Stop
