@@ -15,8 +15,8 @@
 4) Bill of materials
 
 
-| Sl no| Sprint no | Materials | Quantity |
-| ————-| ——————————| ————————-—| —————————|
+|Sl no. | Sprint no. | Material| Quantity|
+|----|-----------| -----------|-------------|
 | 1| 2| Aluminium hollow pipes| 200cm |
 | 2| 2| Screws and bolts| 3 |
 | 3| 2| Dc motors| 3 |
