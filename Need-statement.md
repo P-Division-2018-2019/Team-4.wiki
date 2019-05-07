@@ -72,7 +72,7 @@ Mine equipment automation comes in four different forms: remote control, telepor
 8.	At least 10 meters.
 9.	Excavation.
 10.	The bot itself should be able to carry the excavated material.
-11.	Movement,360 degrees rotation, should emit light, should emit sound, camera.
+11.	Movement,360 degrees rotation.
 
 Obtain the information through basic survey and customer interaction and arrive at requirements
 
@@ -149,8 +149,7 @@ Prepare a bot within Rs.5000 which digs through land and collects mud samples wh
 
 1. Movement.
 2. Storage unit of the bot.
-3. Buzzer after the job is done.
-4. 360 degrees rotation of the excavator.
+3. 360 degrees rotation of the excavator.
 5. It should be controlled by the wireless means.
 
 ## Problem definition version 1.6
