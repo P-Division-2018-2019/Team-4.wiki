@@ -10,3 +10,13 @@
 3) Model 
 
 ![WhatsApp Image 2019-05-07 at 3 49 30 PM](https://user-images.githubusercontent.com/46956008/57293598-cb76ef80-70e2-11e9-9e36-a672d6d3e11e.jpeg)
+
+
+4) Bill of materials
+
+|Sl no|Sprint no|Materials|Quantity|
+|.....|......|.......|.....|
+|1|2|Aluminium hollow pipes|200cm|
+|2|2|Screws and bolts|3|
+|3|2|Dc motors|4|
+|4|2|2 channel relays|4|
