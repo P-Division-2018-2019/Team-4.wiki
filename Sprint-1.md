@@ -6,10 +6,17 @@
 2) Circuit Diagram:
 
 
+![wheels](https://user-images.githubusercontent.com/46956008/57294516-8902e200-70e5-11e9-8d04-32e2ef7ac7cb.JPG)
+
 
 3) Bill Of Material:
 
-![WhatsApp Image 2019-05-07 at 3 41 50 PM](https://user-images.githubusercontent.com/46956008/57292272-0119d980-70df-11e9-85ae-e61196c7a75a.jpeg)
+|Sl no. | Sprint no. | Material| Quantity|
+|----|-----------| -----------|-------------|
+| 1 | 1  | Wheels | 4|
+|2 | 1  | Metal base | 1|
+|3 | 1 | DC motors |  2|
+|4| 1 | channel realy | 2 |
 4)3D Model:
 
 ![5](https://user-images.githubusercontent.com/42488110/49498893-9136c700-f892-11e8-8427-871b3ec0a000.PNG)
