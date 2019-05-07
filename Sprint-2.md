@@ -41,3 +41,9 @@ Movement of support 3:
 Rotation of rotating plate:
 - Right
 - Left
+
+
+6) 3D Model:
+
+
+![Screenshot (33)](https://user-images.githubusercontent.com/46956008/57318316-a781d100-7117-11e9-91e6-20846e3c92ec.png)
