@@ -37,7 +37,10 @@
 |9|3|‘L’ clamps(1/2”)|10|
 
 
+6} Functionality test report: 
+     
 
+       In this sprint our bot could perform all of the following operations:
 
 Locomotion
 - Forward
@@ -45,3 +48,20 @@ Locomotion
 - Right
 - Left 
 - Stop
+
+
+Movement of support 1:
+- Upwards
+- Downwards
+
+Movement of support 2:
+- Upwards
+- Downwards
+
+Movement of support 3:
+- Upwards
+- Downwards
+
+Rotation of rotating plate:
+- Right
+- Left
